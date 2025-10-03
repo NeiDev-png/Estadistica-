@@ -65,3 +65,7 @@ prob_a
 k <- 2
 prob_b <- round(pbinom(k, n, p), 4)
 prob_b
+
+
+
+hola sebas, chupelo
